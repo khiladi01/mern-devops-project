@@ -9,9 +9,9 @@ services:
   
   backend:
    image: backend:latest
-   build: /backend
+   build: ./backend
    ports:
-     - "5000/5000"
+     - "5000:5000"
    volumes:
      - ./backend:/app
 
