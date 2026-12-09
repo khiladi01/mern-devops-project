@@ -4,7 +4,7 @@
   "description": "PeopleDesk Employee Management System UI",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "vite",
+    "start": "vite",
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0"
   },
