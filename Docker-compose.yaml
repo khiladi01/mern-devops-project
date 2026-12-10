@@ -12,7 +12,10 @@ services:
    build: ./backend
    ports:
      - "5000:5000"
-   volumes:
+  environment:
+    - MONGO_URI=${MONGO_URI}
+    - JWT_SECRET=${JWT_SECRET}
+  volumes:
      - ./backend:/app
 
   db:
